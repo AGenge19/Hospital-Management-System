@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Logic Controls</title>
+    <style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: beige;
+        justify-content: center;
+        padding: 40px 20px;
+
+        .form-container {
+            background-color: aquamarine;
+            padding: 30px;
+            border-radius: 8px;
+            width: 100%;
+            max-width: 480px;
+            border: 1px solid #e9d8d8;
+        }
+
+        .form-container h2 {
+            margin-bottom: 20px;
+            font-size: 20px;
+            color: black;
+        }
+
+        .label {
+            display: block;
+            margin-bottom: 4px;
+            font-size: 14px;
+            color: gray;
+        }
+
+        input, select, textarea {
+            width: 100px;
+            padding: 8px 10px;
+            margin-bottom: 16px;
+            border: 1px solid lightblue;
+            border-radius: 4px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        button[type="submit"] {
+            width: 100px;
+            padding: 10px;
+            background-color: aquamarine;
+            color: azure;
+            border: none;
+            border-radius: 4px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+    }
+
+</style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Login</h2>
+
+        <label for="username">Username</label>
+        <input type="text"
+               id="username"
+               name="username"
+               placeholder="Enter your username"
+               required
+               minlength="3"
+               maxlength="50">
+
+        <label for="password">Password</label>
+        <input type="password"
+               id="password"
+               name="password"
+               placeholder="Enter your password"
+               required
+               minlength="6">
+          
+        
+        <label for="role">Login as</label>
+        <select id="role" name="role" required>
+            <option value="">Select Role</option>
+            <option value="patient">Patient</option>
+            <option value="doctor">Doctor</option>
+            <option value="admin">Admin</option>
+        </select>           
+        
+        <button type="submit">Login</button>
+               
+    </div>
+</body>
+
+</html>
+
